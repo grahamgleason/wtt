@@ -1,0 +1,67 @@
+[
+  {
+    "emoji": "🖥️",
+    "title": "AUTOPILOT AWAKENING",
+    "scene": "BullBear sits with his back to us in a dim, humming server room, staring up at a wall of monitors looping green/red candles that never resolve — one screen just displays 'THINKING...' on an endless loop. His crown flame flickers like a status LED. The pink companion perches on his shoulder, single red eye reflecting the monitor glow, fixated on a tiny 'AI AGENT: PAUSED FOR COFFEE' popup. BullBear grips a lukewarm mug that says 'GM' in a shaky mutant claw, the ₿ chain glinting under blue terminal light, his white wing drooping in wait, black wing folded like a monitor stand.",
+    "style": "Photoreal cinema, moody blue-green server-room lighting, shallow depth of field",
+    "camera": "Over-the-shoulder low angle, monitor wall filling the background as bokeh",
+    "reference": "Blade Runner 2049 server-room lighting meets a trading floor at 3am",
+    "ct_lore": "The bot is 'thinking' — patience is the only alpha left.",
+    "medium": "Photoreal cinema",
+    "narrative_tag": "AI agent trading bots go fully autonomous",
+    "tone_match": "CHOP — the absurdist stillness of watching an AI 'think' instead of trade captures the market's sideways, waiting-room mood",
+    "virality_note": "Every degen who has stared at a stuck bot log will recognize the dead-screen 'still loading' gag instantly"
+  },
+  {
+    "emoji": "🎟️",
+    "title": "SCRATCH & SIGH",
+    "scene": "A worn, half-scratched instant lottery ticket lies on a diner counter under 'MEMECOIN MILLIONS' in gaudy gold foil. BullBear's mutant head is the ticket's illustrated mascot, mid-scratch with a coin, his crown flame rendered as the ticket's foil starburst. The pink companion peeks from a cartoon inset in the corner, single red eye wide, holding a coffee cup labeled 'utility SZN.' Half the scratched panels reveal 'TRY AGAIN,' the rest reveal tiny ₿ symbols matching his chain pendant, with a coffee ring stain smudged over the black-wing icon.",
+    "style": "Retro Americana print/packaging design, foil-stamped illustration, diner counter photography backdrop",
+    "camera": "Flat-lay overhead shot, natural window light",
+    "reference": "Classic state lottery scratcher design merged with 90s cereal-box mascot art",
+    "ct_lore": "Scratched three cards, got two rugs and a 'try again' — utility season starts tomorrow, promise.",
+    "medium": "Print artifact — scratch-off lottery ticket",
+    "narrative_tag": "Memecoin fatigue vs. utility-season rotation",
+    "tone_match": "CHOP — the shrug-and-try-again resignation of a market waiting for the next real catalyst",
+    "virality_note": "The universally recognizable scratcher format reads as a degen-odds joke instantly and is easy to caption and share"
+  },
+  {
+    "emoji": "🌈",
+    "title": "LOADING BRIDGE...",
+    "scene": "A 16-bit pixel-art platformer freeze-frame: BullBear mid-jump between two floating pixel islands, a rainbow bridge sprite flickering beneath his feet with a 'CONNECTING...' progress bar stuck at 97%. His green slime horns drip in blocky animated frames. The pink companion is a tiny 8-bit sidekick sprite clinging to his cloak with a pixel speech bubble reading 'ALMOST THERE.' His gold ₿ pendant spins like a coin pickup icon, and the purple chest gem pulses like a power-up glow.",
+    "style": "16-bit retro platformer game art, chunky pixel shading, scanline overlay",
+    "camera": "Side-scrolling 2D game camera, mid-jump freeze frame",
+    "reference": "Classic SNES rope-bridge platformer level aesthetic",
+    "ct_lore": "Bridging assets shouldn't feel like a boss level — chain abstraction when?",
+    "medium": "Game art — 16-bit pixel platformer",
+    "narrative_tag": "L2 fee wars / chain abstraction fatigue",
+    "tone_match": "CHOP — a progress bar frozen at 97% is peak waiting-room absurdism",
+    "virality_note": "The frozen loading bar is an instantly relatable 'it's still loading' meme format primed for reaction-posting"
+  },
+  {
+    "emoji": "🏦",
+    "title": "THE VAULT VISIT",
+    "scene": "A grainy, handheld documentary photo captures BullBear standing awkwardly in a fluorescent-lit bank vault beside stacked gold bars, each stamped with a tiny tokenized-asset QR code. A bored human teller photocopies a 'Real World Asset Certificate' in the background. BullBear's cloak looks out of place against the beige walls, purple graffiti lettering peeking from under an ill-fitting suit jacket he's draped over his shoulders. The pink companion sits in a coin-roll wire basket cart, red eye wide with confusion, his black spiked wing folded awkwardly to fit through the vault door.",
+    "style": "Gritty 35mm documentary photography, fluorescent color cast, slight motion blur",
+    "camera": "Candid handheld mid-shot, slightly off-center framing",
+    "reference": "1970s bank-heist photojournalism essay style",
+    "ct_lore": "The gold bars finally have tickers — RWA guy still doesn't own a suit that fits.",
+    "medium": "Documentary photography",
+    "narrative_tag": "RWA tokenization mainstreaming into TradFi",
+    "tone_match": "CHOP — the mundane, bureaucratic patience of onchain finance meeting paperwork mirrors the market's grind",
+    "virality_note": "The fish-out-of-water contrast of a wild mutant in a sterile bank vault is an instant visual punchline"
+  },
+  {
+    "emoji": "🖼️",
+    "title": "THE ORACLE OF DELPHI (DEGEN EDITION)",
+    "scene": "A Renaissance oil-painting parody: BullBear enthroned on a cracked marble pedestal, his black cloak draped like a toga, crown flame rendered as a gilded halo of fire, white angel wing and black bat wing spread symmetrically like a religious icon, purple chest gem glowing like a sacred relic. Hovering cherubs are replaced by tiny floating betting-slip scrolls reading 'YES 52% / NO 48%.' The pink companion crouches at his feet like a temple gargoyle, holding an offering bowl of coin tokens, beneath an ornate gold frame engraved 'CONSULT THE MARKET.'",
+    "style": "Fine art parody, Renaissance/Baroque oil painting technique, ornate gilded frame",
+    "camera": "Static frontal museum-portrait composition",
+    "reference": "Raphael's enthroned-figure staging crossed with religious icon painting",
+    "ct_lore": "Prediction markets are the new oracle — 52/48 and the crowd is never wrong (except when it is).",
+    "medium": "Fine art parody",
+    "narrative_tag": "Prediction markets eating mainstream attention",
+    "tone_match": "CHOP — the mock-reverence of treating a coinflip market like sacred prophecy is absurdist patience distilled",
+    "virality_note": "The museum-painting format begs to be captioned and shared as an ironic 'big brain' worship meme"
+  }
+]
